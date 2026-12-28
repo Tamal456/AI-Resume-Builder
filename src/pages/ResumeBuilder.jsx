@@ -909,12 +909,33 @@ async function handleDownloadPDF() {
           white-space: nowrap;
         }
 
-        .builder-skill-input-row {
-          display: grid;
-          grid-template-columns: minmax(0, 1.6fr) minmax(150px, 0.8fr) minmax(150px, 0.8fr) auto;
-          align-items: end;
-          gap: 12px;
-        }
+.builder-skill-input-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 12px;
+  width: 100%;
+}
+
+.builder-skill-name-field,
+.builder-skill-type-field,
+.builder-skill-proficiency-field {
+  min-width: 0;
+  width: 100%;
+}
+
+.builder-skill-name-field select,
+.builder-skill-type-field select,
+.builder-skill-proficiency-field select {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.builder-skill-add-button {
+  width: 100%;
+  min-height: 44px;
+  white-space: nowrap;
+}
 
         .builder-skill-name-field,
         .builder-skill-type-field,
